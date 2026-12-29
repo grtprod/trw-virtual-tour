@@ -71,6 +71,20 @@
 	
 
 	
+	<scene name="scene_38_drop_off_area" title="Drop Off Area" onstart="" thumburl="panos/38_Drop_Off_Area.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+		
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="20.0" vlookat="-16.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/38_Drop_Off_Area.tiles/preview.jpg" />
+
+		<image>
+			<sphere url="panos/38_Drop_Off_Area.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1488x744,2976x1488,5952x2976,11904x5952" />
+		</image>
+
+	</scene>
+
 	<scene name="scene_0_lift_lobby" title="Lift Lobby" onstart="" thumburl="panos/0_Lift_Lobby.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
 		
 		<control bouncinglimits="calc:image.cube ? true : false" />
@@ -85,44 +99,72 @@
 
 	</scene>
 
-	<scene name="scene_1_main_entrance" title="Main Entrance" onstart="" thumburl="panos/1_Main_Entrance.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+	<scene name="scene_1_main_entrance" title="Main Entrance" onstart="" thumburl="panos/1_Main_Entrance_v2.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
 		
 		<control bouncinglimits="calc:image.cube ? true : false" />
 
 		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
 
-		<preview url="panos/1_Main_Entrance.tiles/preview.jpg" />
+		<preview url="panos/1_Main_Entrance_v2.tiles/preview.jpg" />
 
 		<image>
-			<sphere url="panos/1_Main_Entrance.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1664x832,3328x1664,6656x3328,13056x6528" />
+			<sphere url="panos/1_Main_Entrance_v2.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1488x744,2976x1488,5952x2976,11904x5952" />
 		</image>
 
 	</scene>
 
-	<scene name="scene_2_main_walkway" title="Main Walkway" onstart="" thumburl="panos/2_Main_Walkway.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+	<scene name="scene_2_main_walkway" title="Main Walkway" onstart="" thumburl="panos/2_Main_Walkway_v2.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
 		
 		<control bouncinglimits="calc:image.cube ? true : false" />
 
 		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
 
-		<preview url="panos/2_Main_Walkway.tiles/preview.jpg" />
+		<preview url="panos/2_Main_Walkway_v2.tiles/preview.jpg" />
 
 		<image>
-			<sphere url="panos/2_Main_Walkway.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1664x832,3328x1664,6656x3328,13056x6528" />
+			<sphere url="panos/2_Main_Walkway_v2.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1488x744,2976x1488,5952x2976,11904x5952" />
 		</image>
 
 	</scene>
 
-	<scene name="scene_3_reception_helpdesk" title="Reception Helpdesk" onstart="" thumburl="panos/3_Reception_Helpdesk.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+	<scene name="scene_3_reception_helpdesk" title="Reception" onstart="" thumburl="panos/3_Reception_v2.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
 		
 		<control bouncinglimits="calc:image.cube ? true : false" />
 
 		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
 
-		<preview url="panos/3_Reception_Helpdesk.tiles/preview.jpg" />
+		<preview url="panos/3_Reception_v2.tiles/preview.jpg" />
 
 		<image>
-			<sphere url="panos/3_Reception_Helpdesk.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1664x832,3328x1664,6656x3328,13056x6528" />
+			<sphere url="panos/3_Reception_v2.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1664x832,3328x1664,6656x3328,13056x6528" />
+		</image>
+
+	</scene>
+
+	<scene name="scene_39_entertainment_lounge" title="Entertainment Lounge" onstart="" thumburl="panos/39_Entertainment_Lounge.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+		
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/39_Entertainment_Lounge.tiles/preview.jpg" />
+
+		<image>
+			<sphere url="panos/39_Entertainment_Lounge.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1488x744,2976x1488,5952x2976,11904x5952" />
+		</image>
+
+	</scene>
+
+	<scene name="scene_40_merchandise_corner" title="Merchandise Corner" onstart="" thumburl="panos/40_Merchandise_Corner.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+		
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/40_Merchandise_Corner.tiles/preview.jpg" />
+
+		<image>
+			<sphere url="panos/40_Merchandise_Corner.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1488x744,2976x1488,5952x2976,11904x5952" />
 		</image>
 
 	</scene>
@@ -193,6 +235,34 @@
 
 		<image>
 			<sphere url="panos/8_Outdoor_Dining_Area.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1664x832,3328x1664,6656x3328,13056x6528" />
+		</image>
+
+	</scene>
+
+	<scene name="scene_41_parcel_vending_area" title="Parcel &amp; Vending Area" onstart="" thumburl="panos/41_Parcel_Vending_Area.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+		
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/41_Parcel_Vending_Area.tiles/preview.jpg" />
+
+		<image>
+			<sphere url="panos/41_Parcel_Vending_Area.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1488x744,2976x1488,5952x2976,11904x5952" />
+		</image>
+
+	</scene>
+
+	<scene name="scene_42_communal_washroom" title="Communal Washroom" onstart="" thumburl="panos/42_Communal_Washroom.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+		
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/42_Communal_Washroom.tiles/preview.jpg" />
+
+		<image>
+			<sphere url="panos/42_Communal_Washroom.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1664x832,3328x1664,6656x3328,13056x6528" />
 		</image>
 
 	</scene>
@@ -379,62 +449,6 @@
 
 	</scene>
 
-	<scene name="scene_22_ruemz_kitchen" title="Ruemz Kitchen" onstart="" thumburl="panos/22_Ruemz_Kitchen.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
-		
-		<control bouncinglimits="calc:image.cube ? true : false" />
-
-		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
-
-		<preview url="panos/22_Ruemz_Kitchen.tiles/preview.jpg" />
-
-		<image>
-			<sphere url="panos/22_Ruemz_Kitchen.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1664x832,3328x1664,6656x3328,13056x6528" />
-		</image>
-
-	</scene>
-
-	<scene name="scene_23_ruemz_lounge" title="Ruemz Lounge" onstart="" thumburl="panos/23_Ruemz_Lounge.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
-		
-		<control bouncinglimits="calc:image.cube ? true : false" />
-
-		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
-
-		<preview url="panos/23_Ruemz_Lounge.tiles/preview.jpg" />
-
-		<image>
-			<sphere url="panos/23_Ruemz_Lounge.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1664x832,3328x1664,6656x3328,13056x6528" />
-		</image>
-
-	</scene>
-
-	<scene name="scene_24_common_corridor" title="Common Corridor" onstart="" thumburl="panos/24_Common_Corridor.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
-		
-		<control bouncinglimits="calc:image.cube ? true : false" />
-
-		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
-
-		<preview url="panos/24_Common_Corridor.tiles/preview.jpg" />
-
-		<image>
-			<sphere url="panos/24_Common_Corridor.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1664x832,3328x1664,6656x3328,13056x6528" />
-		</image>
-
-	</scene>
-
-	<scene name="scene_25_lift_lobby" title="Lift Lobby" onstart="" thumburl="panos/25_Lift_Lobby.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
-		
-		<control bouncinglimits="calc:image.cube ? true : false" />
-
-		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
-
-		<preview url="panos/25_Lift_Lobby.tiles/preview.jpg" />
-
-		<image>
-			<sphere url="panos/25_Lift_Lobby.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1664x832,3328x1664,6656x3328,13056x6528" />
-		</image>
-
-	</scene>
-
 	<scene name="scene_26_ruemz_en_suites_single" title="Ruemz En-suites Single" onstart="" thumburl="panos/26_Ruemz_En_suites_Single.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
 		
 		<control bouncinglimits="calc:image.cube ? true : false" />
@@ -445,6 +459,48 @@
 
 		<image>
 			<sphere url="panos/26_Ruemz_En_suites_Single.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1664x832,3328x1664,6656x3328,13056x6528" />
+		</image>
+
+	</scene>
+
+	<scene name="scene_23_ruemz_lounge" title="Ruemz Lounge" onstart="" thumburl="panos/23_Ruemz_Lounge_v2.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+		
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="-35.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/23_Ruemz_Lounge_v2.tiles/preview.jpg" />
+
+		<image>
+			<sphere url="panos/23_Ruemz_Lounge_v2.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1488x744,2976x1488,5952x2976,11904x5952" />
+		</image>
+
+	</scene>
+
+	<scene name="scene_24_common_corridor" title="Common Corridor" onstart="" thumburl="panos/24_Common_Corridor_v2.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+		
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/24_Common_Corridor_v2.tiles/preview.jpg" />
+
+		<image>
+			<sphere url="panos/24_Common_Corridor_v2.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1488x744,2976x1488,5952x2976,11904x5952" />
+		</image>
+
+	</scene>
+
+	<scene name="scene_25_lift_lobby" title="Lift Lobby" onstart="" thumburl="panos/25_Lift_Lobby_v2.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+		
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="70.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/25_Lift_Lobby_v2.tiles/preview.jpg" />
+
+		<image>
+			<sphere url="panos/25_Lift_Lobby_v2.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1488x744,2976x1488,5952x2976,11904x5952" />
 		</image>
 
 	</scene>
@@ -505,12 +561,48 @@
 
 	</scene>
 
-	<!--
-		OLD OFF-CAMPUS SCENES (retired from menu — replaced by YOIHO Dorsett Waterfront below).
-		Kept commented for easy rollback until tile folders panos/31_* … panos/37_* are deleted later.
-		Former menu: Entrance, Apartment Common, Single Room, Twin Room, Student Lounge, Common Kitchen, Gym.
-	-->
-	<!--
+	<scene name="scene_22_ruemz_kitchen" title="Ruemz Kitchen" onstart="" thumburl="panos/22_Ruemz_Kitchen_v2.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+		
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/22_Ruemz_Kitchen_v2.tiles/preview.jpg" />
+
+		<image>
+			<sphere url="panos/22_Ruemz_Kitchen_v2.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1488x744,2976x1488,5952x2976,11904x5952" />
+		</image>
+
+	</scene>
+
+	<scene name="scene_43_ruemz_dining_area" title="Ruemz Dining Area" onstart="" thumburl="panos/43_Ruemz_Dining_Area.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+		
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="60.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/43_Ruemz_Dining_Area.tiles/preview.jpg" />
+
+		<image>
+			<sphere url="panos/43_Ruemz_Dining_Area.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1488x744,2976x1488,5952x2976,11904x5952" />
+		</image>
+
+	</scene>
+
+	<scene name="scene_44_ruemz_communal_washroom" title="Ruemz Communal Washroom" onstart="" thumburl="panos/44_Ruemz_Communal_Washroom.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+		
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="75.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/44_Ruemz_Communal_Washroom.tiles/preview.jpg" />
+
+		<image>
+			<sphere url="panos/44_Ruemz_Communal_Washroom.tiles/l%l/%0v/l%l_%0v_%0h.jpg" multires="512,1488x744,2976x1488,5952x2976,11904x5952" />
+		</image>
+
+	</scene>
+
 	<scene name="scene_31_entrance" title="Entrance" onstart="" thumburl="panos/31_Entrance.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
 		
 		<control bouncinglimits="calc:image.cube ? true : false" />
@@ -608,9 +700,7 @@
 		</image>
 
 	</scene>
-	-->
 
-	<!-- YOIHO Dorsett Waterfront (Off-campus) — live replacement for the block above -->
 	<scene name="scene_yoiho_studio_single_twin" title="Studio Single/Twin" onstart="" thumburl="panos/Yoiho_Studio_Single_Twin.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
 		
 		<control bouncinglimits="calc:image.cube ? true : false" />
